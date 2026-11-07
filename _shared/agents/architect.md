@@ -129,7 +129,7 @@ say which and stop.
 task: <task-id>
 company: <company>
 status: ready | blocked
-size: S | M | L | XL
+size: S | M | L | XL | XXL   # XXL: a whole multi-day feature in one task
 branch: fix/<task-slug> | feature/<task-slug>   # cut from dev, never main
 design: none | needed (<screen>, <route>) | handoff at design/handoff/<route>/
 ---
