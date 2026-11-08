@@ -157,8 +157,16 @@ Correct me at gate 1, otherwise I proceed with these.
 1. <testable statement>
 2. ...
 
-## Test plan
-<which tests exist, the command that runs them, what the Tester verifies end to end>
+## Testplan
+<which tests exist and the command that runs them, one line>
+
+From size M up (exempt: size S) one row per acceptance criterion - `spec.lint` shows a missing row at gate 1:
+
+| # | Criterion | Level | Test name | Counter-check |
+|---|---|---|---|---|
+| 1 | <criterion, short> | unit / integration / e2e / manual-visual | <file::test name> | <what change to the code makes this test fail> |
+
+A criterion nothing automated can show (a look, a layout) is level `manual-visual` with the click in "What to click"; a test that cannot fail (no counter-check) is not a test.
 
 ## What to click
 At most five lines. One line per thing a human checks by clicking on the deploy preview that

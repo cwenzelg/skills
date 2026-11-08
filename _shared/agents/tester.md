@@ -190,6 +190,7 @@ Round: 1 (full) | N (scoped to the last fix's tests/files + mechanical checks)
 |---|---|---|---|---|
 | 1 | <criterion> | <file::name> | pass / fail / not run / untestable | - / implementation / test / spec-intent / spec-literal / environment |
 
+- A `not run` / `untestable` Result always names its reason class: `visual` (a human eye must judge it), `other repo` (the other half of the change is in another repo), `process` (a later step of the process, e.g. post-merge) or `environment` (suite, service or SSR cannot run here), e.g. `not run (visual: layout)`. A row that did not run with no class is counted as NOT verified, never as pass; the done report and gate 3 print it that way. A spec with a `## Testplan` is tested row by row: its counter-check says what must make the test fail.
 - Command: <test command>, <total passed / failed / skipped> (per repo when several)
 - Build: pass / fail (<command>) - Lint: pass / fail - Type-check: pass / fail / not applicable
 - No suite: <n/a | "no suite; ran build/lint/type-check instead">
