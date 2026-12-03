@@ -66,3 +66,4 @@ A font somebody on the team declared free for commercial use (no purchase, no ex
 | inherit | free for commercial use | not given | stated by Christian Wenzel, 2026-09-23: "free - inherit is a CSS keyword (font-family: inherit), not a font family; no licence required. Front desk unblocking task 20260923-font-gat" |
 | Cormorant Garamond | free for commercial use | not given | stated by Christian Wenzel, 2026-10-25: "free Cormorant Garamond" |
 | Anton | free for commercial use | not given | stated by Christian Wenzel, 2026-11-03: "free Anton" |
+| Inter Display | free for commercial use | not given | stated by Christian Wenzel, 2026-12-03: "free Inter Display" |
